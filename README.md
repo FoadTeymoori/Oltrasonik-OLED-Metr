@@ -12,10 +12,6 @@
 </p>
 
 
-</div>
-
----
-
 ## ✨ درباره پروژه
 
 پروژه ما یک متر دیجیتال جمع‌وجور است که فاصله تا مانع را با استفاده از سنسور التراسونیک اندازه‌گیری می‌کند و نتیجه را روی نمایشگر OLED نشان می‌دهد.
@@ -24,9 +20,6 @@
 <div align="center">
   <img width="95%" alt="نمای پروژه Oltrasonik-OLED-Metr" src="https://github.com/user-attachments/assets/cbe5c236-ee17-4b77-bf31-d376fd2f0408" />
 </div>
-
-
-
 
 
 
