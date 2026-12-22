@@ -26,6 +26,23 @@
 
 ⚠️ دقت و اندازه‌گیری میتونه با توجه به نوع سنسور، سطح و زاویه مانع و شرایط محیط تغییر کنه؛ این پروژه بیشتر جنبه یادگیری داره.
 
+## 🔌 اتصالات سخت‌افزاری (Hardware & Wiring)
+
+در این پروژه از سنسور اولتراسونیک **HC-SR04** برای اندازه‌گیری فاصله و نمایشگر **OLED I2C** برای نمایش مقدار اندازه‌گیری‌شده استفاده شده است.
+
+
+
+| قطعه | پایه قطعه | پایه آردوینو |
+|---|---|---|
+| HC-SR04 | VCC | 5V |
+| HC-SR04 | GND | GND |
+| HC-SR04 | TRIG | D7 |
+| HC-SR04 | ECHO | D6 |
+| OLED | VCC | 5V |
+| OLED | GND | GND |
+| OLED | SDA | SDA |
+| OLED | SCL | SCL |
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,50:007C91,100:00D4FF&height=100&section=footer" width="100%" alt="Footer">
 
