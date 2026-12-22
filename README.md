@@ -18,8 +18,9 @@
 
 
 <div align="center">
-  <img width="95%" alt="نمای پروژه Oltrasonik-OLED-Metr" src="https://github.com/user-attachments/assets/cbe5c236-ee17-4b77-bf31-d376fd2f0408" />
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/38e00c3e-0a5b-48ed-b6b7-e45c1ba63f8b" />
 </div>
+
 
 
 
